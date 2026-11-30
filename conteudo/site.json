@@ -9,138 +9,6 @@
     "foto": "/fotos/jr-kettlebell-hd.jpg",
     "selo": "🎓 **Educação Física** + especialista em Alta Performance"
   },
-  "fotos_quem_sou_eu": {
-    "formacao": {
-      "foto": "/fotos/jr-athletic-lab-corpo.jpg",
-      "inteira": false
-    },
-    "de_onde_eu_vim": {
-      "foto": "/fotos/jr-futebol-chute.jpg",
-      "inteira": false
-    },
-    "lesao": {
-      "foto": "/fotos/jr-futsal-sao-caetano-11.jpg",
-      "inteira": true
-    },
-    "endurance": {
-      "foto": "/fotos/jr-corrida-praia.jpg",
-      "inteira": false
-    }
-  },
-  "fotos_servicos": {
-    "alta_performance": {
-      "foto": "/fotos/servico-performance-agachamento.jpg",
-      "inteira": true
-    },
-    "saude": {
-      "foto": "/fotos/servico-saude-supino.jpg",
-      "inteira": true
-    },
-    "emagrecimento": {
-      "foto": "/fotos/servico-forca-barra.jpg",
-      "inteira": true
-    }
-  },
-  "depoimentos": [
-    {
-      "foto": "/fotos/depoimento-heberty.jpg",
-      "descricao_foto": "Heberty Silva jogando futsal",
-      "titulo": "Atleta de futsal · volta ao jogo",
-      "texto": "Tive uma lesão séria de LCA, LCM e menisco e fiz toda minha recuperação e fortalecimento com você. Foi um processo longo, mas hoje consegui voltar a jogar sem dor e com muito mais confiança. Obrigado por toda ajuda e dedicação nesse período, fez total diferença pra mim 🙏",
-      "nome": "Heberty Silva"
-    }
-  ],
-  "resultados": [
-    {
-      "foto": "/fotos/resultado-1.png",
-      "descricao_foto": "Antes e depois de aluno",
-      "titulo": "2 meses",
-      "texto": "Acompanhamento com treino individualizado."
-    },
-    {
-      "foto": "/fotos/resultado-2.png",
-      "descricao_foto": "Antes e depois",
-      "titulo": "1 mês",
-      "texto": "Acompanhamento com treino individualizado."
-    }
-  ],
-  "planos": [
-    {
-      "nome": "Básico",
-      "duracao": "1 mês",
-      "preco_pix": 180,
-      "cartao": "cartão de crédito parcelado com juros da bandeira",
-      "itens": [
-        "Avaliação inicial completa",
-        "Treino no app Mfit",
-        "Suporte 7 dias no WhatsApp"
-      ],
-      "recomendado": false
-    },
-    {
-      "nome": "Premium",
-      "duracao": "3 meses",
-      "preco_pix": 350,
-      "cartao": "cartão de crédito parcelado com juros da bandeira",
-      "itens": [
-        "Tudo do Básico",
-        "3 atualizações de treino",
-        "Reavaliação e ajustes"
-      ],
-      "recomendado": true
-    },
-    {
-      "nome": "Elite",
-      "duracao": "6 meses",
-      "preco_pix": 550,
-      "cartao": "cartão de crédito parcelado com juros da bandeira",
-      "itens": [
-        "Tudo do Premium",
-        "6 atualizações de treino",
-        "Melhor custo por mês"
-      ],
-      "recomendado": false
-    }
-  ],
-  "observacao_pagamento": "Pix ou cartão de crédito, à vista ou parcelado.",
-  "perguntas": [
-    {
-      "pergunta": "Preciso já treinar para contratar a consultoria?",
-      "resposta": "Não. O treino se adapta ao seu nível — do iniciante ao avançado, cada treino é individualizado."
-    },
-    {
-      "pergunta": "O treinamento é adaptado para iniciantes?",
-      "resposta": "Sim."
-    },
-    {
-      "pergunta": "Posso contratar mesmo morando em outra cidade?",
-      "resposta": "Sim, a consultoria online atende qualquer lugar do mundo."
-    },
-    {
-      "pergunta": "Como funciona a avaliação inicial?",
-      "resposta": "Formulário de anamnese, avaliação do movimento por vídeo (para identificar possíveis disfunções articulares) e avaliação de assimetria de força (para ver se existe diferença de força entre as pernas)."
-    },
-    {
-      "pergunta": "Como são feitas as atualizações do treino?",
-      "resposta": "Dentro do aplicativo Mfit, de acordo com a evolução de cada aluno."
-    },
-    {
-      "pergunta": "O treinamento é indicado para quem busca emagrecimento?",
-      "resposta": "Sim. O treino ajuda a acelerar o metabolismo e o gasto de calorias."
-    },
-    {
-      "pergunta": "A preparação física serve para atletas amadores?",
-      "resposta": "Sim — atletas amadores e também profissionais."
-    },
-    {
-      "pergunta": "Como faço para contratar?",
-      "resposta": "Clique em “Fale comigo” e me chame no WhatsApp."
-    },
-    {
-      "pergunta": "Quais são as formas de pagamento?",
-      "resposta": "Pix e cartão de crédito, à vista ou parcelado."
-    }
-  ],
   "numeros": [
     {
       "valor": "+100",
@@ -166,7 +34,8 @@
       "CVTF 1",
       "CVTF 2",
       "Quiropraxia",
-      "Ventosaterapia"
+      "Ventosaterapia",
+      "Liberação miofascial "
     ],
     "de_onde_eu_vim": "Sou ex-atleta da categoria de base no futebol de campo e federado no futsal, com passagem por:",
     "clubes": [
@@ -189,8 +58,27 @@
       "🏊 Natação",
       "🚴 Ciclismo",
       "🏃 Corrida",
-      "🌊 Águas abertas"
+      "🌊 Águas abertas",
+      "Futebol e Futsal "
     ]
+  },
+  "fotos_quem_sou_eu": {
+    "formacao": {
+      "foto": "/fotos/jr-athletic-lab-corpo.jpg",
+      "inteira": false
+    },
+    "de_onde_eu_vim": {
+      "foto": "/fotos/jr-futebol-chute.jpg",
+      "inteira": false
+    },
+    "lesao": {
+      "foto": "/fotos/jr-futsal-sao-caetano-11.jpg",
+      "inteira": true
+    },
+    "endurance": {
+      "foto": "/fotos/jr-corrida-praia.jpg",
+      "inteira": false
+    }
   },
   "frase": "Cada pessoa tem uma história, uma rotina e um objetivo. O treinamento deve ser **individualizado** — não copiado de outra pessoa.",
   "crencas": [
@@ -237,8 +125,8 @@
       "itens": [
         "Força e potência muscular",
         "Velocidade e aceleração",
-        "Resistência física",
         "Agilidade e mudanças de direção",
+        "Resistência física",
         "Mobilidade, estabilidade e fortalecimento",
         "Preparação física individualizada para as demandas do esporte"
       ]
@@ -264,6 +152,20 @@
       ]
     }
   },
+  "fotos_servicos": {
+    "alta_performance": {
+      "foto": "/fotos/servico-performance-agachamento.jpg",
+      "inteira": true
+    },
+    "saude": {
+      "foto": "/fotos/servico-saude-supino.jpg",
+      "inteira": true
+    },
+    "emagrecimento": {
+      "foto": "/fotos/servico-forca-barra.jpg",
+      "inteira": true
+    }
+  },
   "metodo": [
     {
       "titulo": "Avaliação inicial",
@@ -284,6 +186,29 @@
     {
       "titulo": "Reavaliação e ajustes",
       "texto": "Analisar resultados e atualizar o plano sempre que necessário."
+    }
+  ],
+  "depoimentos": [
+    {
+      "foto": "/fotos/depoimento-heberty.jpg",
+      "descricao_foto": "Heberty Silva jogando futsal",
+      "titulo": "Atleta de futsal · volta ao jogo",
+      "texto": "Tive uma lesão séria de LCA, LCM e menisco e fiz toda minha recuperação e fortalecimento com você. Foi um processo longo, mas hoje consegui voltar a jogar sem dor e com muito mais confiança. Obrigado por toda ajuda e dedicação nesse período, fez total diferença pra mim 🙏",
+      "nome": "Heberty Silva"
+    }
+  ],
+  "resultados": [
+    {
+      "foto": "/fotos/resultado-1.png",
+      "descricao_foto": "Antes e depois de aluno",
+      "titulo": "2 meses",
+      "texto": "Acompanhamento com treino individualizado."
+    },
+    {
+      "foto": "/fotos/resultado-2.png",
+      "descricao_foto": "Antes e depois",
+      "titulo": "1 mês",
+      "texto": "Acompanhamento com treino individualizado."
     }
   ],
   "consultoria": {
@@ -316,6 +241,38 @@
       "Seu treino começa a ser montado. Bora pro choque ⚡"
     ]
   },
+  "planos": [
+    {
+      "nome": "Básico",
+      "duracao": "1 mês ( valores via wpp )",
+      "itens": [
+        "Avaliação inicial completa",
+        "Treino no app Mfit",
+        "Suporte 7 dias no WhatsApp"
+      ],
+      "recomendado": false
+    },
+    {
+      "nome": "Premium",
+      "duracao": "3 meses ( valores via wpp )",
+      "itens": [
+        "Tudo do Básico",
+        "3 atualizações de treino",
+        "Reavaliação e ajustes"
+      ],
+      "recomendado": true
+    },
+    {
+      "nome": "Elite",
+      "duracao": "6 meses ( valores via wpp )",
+      "itens": [
+        "Tudo do Premium",
+        "6 atualizações de treino",
+        "Melhor custo por mês"
+      ],
+      "recomendado": false
+    }
+  ],
   "presencial": {
     "texto": "Cada sessão é individualizada de acordo com o seu objetivo, e a duração depende da sua necessidade.",
     "atendimentos": [
@@ -323,16 +280,6 @@
         "icone": "🏋️",
         "titulo": "Treinamento presencial",
         "texto": "Treino individual, acompanhado de perto."
-      },
-      {
-        "icone": "🦴",
-        "titulo": "Quiropraxia",
-        "texto": "Técnica Yawara Sentai."
-      },
-      {
-        "icone": "🫙",
-        "titulo": "Ventosaterapia",
-        "texto": "Terapia manual complementar ao treino."
       }
     ],
     "informacoes": [
@@ -341,5 +288,43 @@
       "📅 Agenda e disponibilidade: **via WhatsApp**",
       "⚠️ Contraindicações e avaliação: **via WhatsApp**"
     ]
-  }
+  },
+  "perguntas": [
+    {
+      "pergunta": "Preciso já treinar para contratar a consultoria?",
+      "resposta": "Não. O treino se adapta ao seu nível — do iniciante ao avançado, cada treino é individualizado."
+    },
+    {
+      "pergunta": "O treinamento é adaptado para iniciantes?",
+      "resposta": "Sim."
+    },
+    {
+      "pergunta": "Posso contratar mesmo morando em outra cidade?",
+      "resposta": "Sim, a consultoria online atende qualquer lugar do mundo."
+    },
+    {
+      "pergunta": "Como funciona a avaliação inicial?",
+      "resposta": "Formulário de anamnese, avaliação do movimento por vídeo (para identificar possíveis disfunções articulares) e avaliação de assimetria de força (para ver se existe diferença de força entre as pernas)."
+    },
+    {
+      "pergunta": "Como são feitas as atualizações do treino?",
+      "resposta": "Dentro do aplicativo Mfit, de acordo com a evolução de cada aluno."
+    },
+    {
+      "pergunta": "O treinamento é indicado para quem busca emagrecimento?",
+      "resposta": "Sim. O treino ajuda a acelerar o metabolismo e o gasto de calorias."
+    },
+    {
+      "pergunta": "A preparação física serve para atletas amadores?",
+      "resposta": "Sim — atletas amadores e também profissionais."
+    },
+    {
+      "pergunta": "Como faço para contratar?",
+      "resposta": "Clique em “Fale comigo” e me chame no WhatsApp."
+    },
+    {
+      "pergunta": "Quais são as formas de pagamento?",
+      "resposta": "Pix e cartão de crédito, à vista ou parcelado."
+    }
+  ]
 }
