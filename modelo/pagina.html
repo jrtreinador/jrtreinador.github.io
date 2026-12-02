@@ -385,12 +385,16 @@
   <div class="plans" id="planos">
 {%- for p in planos %}
     <div class="plan{% if p.recomendado %} top{% endif %}">{% if p.recomendado %}<span class="flag">Recomendado</span>{% endif %}<h3>{{ p.nome }}</h3><span class="per">{{ p.duracao }}</span>
-      <div class="price"><small>R$</small>{{ p.preco_pix|preco }} <small>no Pix</small></div><div class="month">{{ p.cartao }}</div>
+      {%- if p.get("preco_pix") %}
+      <div class="price"><small>R$</small>{{ p.preco_pix|preco }} <small>no Pix</small></div>{% if p.get("cartao") %}<div class="month">{{ p.cartao }}</div>{% endif %}
+      {%- endif %}
       <ul>{% for i in p.itens %}<li>{{ i }}</li>{% endfor %}</ul>
       <a class="btn{% if not p.recomendado %} ghost{% endif %} plan-btn" data-plano="{{ p.nome }} ({{ p.duracao }})" href="#">Quero o {{ p.nome }}</a></div>
 {%- endfor %}
   </div>
+  {%- if observacao_pagamento is defined and observacao_pagamento %}
   <p class="note" style="text-align:center">{{ observacao_pagamento }}</p>
+  {%- endif %}
 
   <div class="hire">
 {%- for t in consultoria.passos %}
