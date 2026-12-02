@@ -27,7 +27,8 @@
   .sub{color:var(--muted);margin:8px auto 0;max-width:480px}
   .chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px 0 6px}
   .chips span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--muted)}
-  form{margin:22px 0 40px}
+  form{margin:22px 0 40px;display:flex;flex-direction:column}
+  fieldset.destaque{order:-1} /* aparece primeiro na tela; no HTML vem depois do nome para o nome ser o título da resposta na Netlify */
   fieldset{border:1px solid var(--line);background:var(--bg2);border-radius:18px;padding:20px 18px 6px;margin-bottom:16px}
   fieldset.destaque{border-color:var(--neon);box-shadow:var(--glow)}
   legend{font-family:"Bebas Neue";font-size:24px;letter-spacing:.03em;padding:0 8px;color:var(--neon)}
@@ -66,16 +67,6 @@
   <input type="hidden" name="form-name" value="diagnostico">
   <p class="hp"><label>Não preencha: <input name="campo-extra"></label></p>
 
-  <fieldset class="destaque">
-    <legend>Antes de começar</legend>
-    <div class="q"><span class="t">Você entende a diferença entre uma planilha pronta de treino e uma consultoria online individualizada?</span>
-      <div class="opts">
-        <label><input type="radio" name="sabe_diferenca" value="Sim" required>Sim</label>
-        <label><input type="radio" name="sabe_diferenca" value="Não">Não</label>
-      </div>
-    </div>
-  </fieldset>
-
   <fieldset>
     <legend>1 · Identificação</legend>
     <div class="q"><label for="nome">Qual é o seu nome?</label><input type="text" id="nome" name="nome" required autocomplete="name"></div>
@@ -93,26 +84,36 @@
     </div>
   </fieldset>
 
+  <fieldset class="destaque">
+    <legend>Antes de começar</legend>
+    <div class="q"><span class="t">Você entende a diferença entre uma planilha pronta de treino e uma consultoria online individualizada?</span>
+      <div class="opts">
+        <label><input type="radio" name="Você entende a diferença entre uma planilha pronta de treino e uma consultoria online individualizada?" value="Sim" required>Sim</label>
+        <label><input type="radio" name="Você entende a diferença entre uma planilha pronta de treino e uma consultoria online individualizada?" value="Não">Não</label>
+      </div>
+    </div>
+  </fieldset>
+
   <fieldset>
     <legend>2 · Objetivos</legend>
     <div class="q"><span class="t">Qual é o seu principal objetivo atualmente?</span>
       <div class="opts">
-        <label><input type="radio" name="objetivo" value="Emagrecimento saudável" required>Emagrecimento saudável</label>
-        <label><input type="radio" name="objetivo" value="Hipertrofia e definição muscular">Hipertrofia e definição muscular</label>
-        <label><input type="radio" name="objetivo" value="Ganho de força e condicionamento">Ganho de força e condicionamento</label>
-        <label><input type="radio" name="objetivo" value="Alta performance esportiva">Alta performance esportiva</label>
-        <label><input type="radio" name="objetivo" value="Saúde e qualidade de vida">Saúde e qualidade de vida</label>
-        <label><input type="radio" name="objetivo" value="Retorno aos exercícios após lesão">Retorno aos exercícios após lesão</label>
+        <label><input type="radio" name="Qual é o seu principal objetivo atualmente?" value="Emagrecimento saudável" required>Emagrecimento saudável</label>
+        <label><input type="radio" name="Qual é o seu principal objetivo atualmente?" value="Hipertrofia e definição muscular">Hipertrofia e definição muscular</label>
+        <label><input type="radio" name="Qual é o seu principal objetivo atualmente?" value="Ganho de força e condicionamento">Ganho de força e condicionamento</label>
+        <label><input type="radio" name="Qual é o seu principal objetivo atualmente?" value="Alta performance esportiva">Alta performance esportiva</label>
+        <label><input type="radio" name="Qual é o seu principal objetivo atualmente?" value="Saúde e qualidade de vida">Saúde e qualidade de vida</label>
+        <label><input type="radio" name="Qual é o seu principal objetivo atualmente?" value="Retorno aos exercícios após lesão">Retorno aos exercícios após lesão</label>
       </div>
     </div>
     <div class="q"><span class="t">O que mais dificulta você alcançar esse objetivo atualmente?</span><small>Pode marcar mais de uma opção.</small>
       <div class="opts" id="dificuldades">
-        <label><input type="checkbox" name="dificuldades" value="Falta de orientação">Falta de orientação</label>
-        <label><input type="checkbox" name="dificuldades" value="Falta de constância">Falta de constância</label>
-        <label><input type="checkbox" name="dificuldades" value="Falta de resultados">Falta de resultados</label>
-        <label><input type="checkbox" name="dificuldades" value="Falta de tempo">Falta de tempo</label>
-        <label><input type="checkbox" name="dificuldades" value="Dores ou limitações físicas">Dores ou limitações físicas</label>
-        <label><input type="checkbox" name="dificuldades" value="Não sei como organizar meus treinos">Não sei como organizar meus treinos</label>
+        <label><input type="checkbox" name="O que mais dificulta você alcançar esse objetivo atualmente?" value="Falta de orientação">Falta de orientação</label>
+        <label><input type="checkbox" name="O que mais dificulta você alcançar esse objetivo atualmente?" value="Falta de constância">Falta de constância</label>
+        <label><input type="checkbox" name="O que mais dificulta você alcançar esse objetivo atualmente?" value="Falta de resultados">Falta de resultados</label>
+        <label><input type="checkbox" name="O que mais dificulta você alcançar esse objetivo atualmente?" value="Falta de tempo">Falta de tempo</label>
+        <label><input type="checkbox" name="O que mais dificulta você alcançar esse objetivo atualmente?" value="Dores ou limitações físicas">Dores ou limitações físicas</label>
+        <label><input type="checkbox" name="O que mais dificulta você alcançar esse objetivo atualmente?" value="Não sei como organizar meus treinos">Não sei como organizar meus treinos</label>
       </div>
       <p class="erro" id="erro-dif">Marque pelo menos uma opção.</p>
     </div>
@@ -124,22 +125,22 @@
     <legend>3 · Situação atual</legend>
     <div class="q"><span class="t">Você pratica exercício físico atualmente?</span>
       <div class="opts">
-        <label><input type="radio" name="pratica_exercicio" value="Sim, regularmente" required>Sim, regularmente</label>
-        <label><input type="radio" name="pratica_exercicio" value="Sim, mas sem frequência">Sim, mas sem frequência</label>
-        <label><input type="radio" name="pratica_exercicio" value="Não pratico atualmente">Não pratico atualmente</label>
+        <label><input type="radio" name="Você pratica exercício físico atualmente?" value="Sim, regularmente" required>Sim, regularmente</label>
+        <label><input type="radio" name="Você pratica exercício físico atualmente?" value="Sim, mas sem frequência">Sim, mas sem frequência</label>
+        <label><input type="radio" name="Você pratica exercício físico atualmente?" value="Não pratico atualmente">Não pratico atualmente</label>
       </div>
     </div>
     <div class="q"><span class="t">Você já teve acompanhamento de um personal ou consultoria online?</span>
       <div class="opts">
-        <label><input type="radio" name="ja_teve_acompanhamento" value="Sim" required>Sim</label>
-        <label><input type="radio" name="ja_teve_acompanhamento" value="Não">Não</label>
+        <label><input type="radio" name="Você já teve acompanhamento de um personal ou consultoria online?" value="Sim" required>Sim</label>
+        <label><input type="radio" name="Você já teve acompanhamento de um personal ou consultoria online?" value="Não">Não</label>
       </div>
     </div>
     <div class="q"><span class="t">Qual formato te interessa mais?</span>
       <div class="opts">
-        <label><input type="radio" name="formato" value="Consultoria online" required>Consultoria online</label>
-        <label><input type="radio" name="formato" value="Presencial em São Paulo">Presencial em São Paulo</label>
-        <label><input type="radio" name="formato" value="Ainda não sei">Ainda não sei</label>
+        <label><input type="radio" name="Qual formato te interessa mais?" value="Consultoria online" required>Consultoria online</label>
+        <label><input type="radio" name="Qual formato te interessa mais?" value="Presencial em São Paulo">Presencial em São Paulo</label>
+        <label><input type="radio" name="Qual formato te interessa mais?" value="Ainda não sei">Ainda não sei</label>
       </div>
     </div>
   </fieldset>
@@ -148,18 +149,18 @@
     <legend>4 · Próximo passo</legend>
     <div class="q"><span class="t">Quando gostaria de começar?</span>
       <div class="opts">
-        <label><input type="radio" name="quando_comecar" value="Imediatamente" required>Imediatamente</label>
-        <label><input type="radio" name="quando_comecar" value="Nos próximos 7 dias">Nos próximos 7 dias</label>
-        <label><input type="radio" name="quando_comecar" value="Nos próximos 30 dias">Nos próximos 30 dias</label>
-        <label><input type="radio" name="quando_comecar" value="Estou apenas pesquisando">Estou apenas pesquisando</label>
+        <label><input type="radio" name="Quando gostaria de começar?" value="Imediatamente" required>Imediatamente</label>
+        <label><input type="radio" name="Quando gostaria de começar?" value="Nos próximos 7 dias">Nos próximos 7 dias</label>
+        <label><input type="radio" name="Quando gostaria de começar?" value="Nos próximos 30 dias">Nos próximos 30 dias</label>
+        <label><input type="radio" name="Quando gostaria de começar?" value="Estou apenas pesquisando">Estou apenas pesquisando</label>
       </div>
     </div>
     <div class="q"><span class="t">Você estaria disposto(a) a investir em um acompanhamento individualizado para alcançar seus objetivos?</span>
       <div class="opts">
-        <label><input type="radio" name="investir" value="Sim, quero começar" required>Sim, quero começar</label>
-        <label><input type="radio" name="investir" value="Sim, gostaria de conhecer os planos">Sim, gostaria de conhecer os planos</label>
-        <label><input type="radio" name="investir" value="Depende do investimento e dos benefícios">Depende do investimento e dos benefícios</label>
-        <label><input type="radio" name="investir" value="Não no momento">Não no momento</label>
+        <label><input type="radio" name="Você estaria disposto(a) a investir em um acompanhamento individualizado?" value="Sim, quero começar" required>Sim, quero começar</label>
+        <label><input type="radio" name="Você estaria disposto(a) a investir em um acompanhamento individualizado?" value="Sim, gostaria de conhecer os planos">Sim, gostaria de conhecer os planos</label>
+        <label><input type="radio" name="Você estaria disposto(a) a investir em um acompanhamento individualizado?" value="Depende do investimento e dos benefícios">Depende do investimento e dos benefícios</label>
+        <label><input type="radio" name="Você estaria disposto(a) a investir em um acompanhamento individualizado?" value="Não no momento">Não no momento</label>
       </div>
     </div>
     <div class="q"><label for="horario">Melhor horário para eu te chamar no WhatsApp</label>
@@ -169,8 +170,9 @@
     </div>
   </fieldset>
 
-  <label class="lgpd"><input type="checkbox" name="consentimento_lgpd" value="Autorizo" required><span><b>Autorizo a AJ Performance</b> a usar os dados informados neste formulário para entrar em contato comigo pelo WhatsApp e e-mail e apresentar seus serviços. Meus dados serão usados apenas para esse fim, não serão compartilhados com terceiros e posso pedir a exclusão a qualquer momento, conforme a LGPD (Lei 13.709/2018).</span></label>
+  <label class="lgpd"><input type="checkbox" name="Consentimento LGPD" value="Autorizo" required><span><b>Autorizo a AJ Performance</b> a usar os dados informados neste formulário para entrar em contato comigo pelo WhatsApp e e-mail e apresentar seus serviços. Meus dados serão usados apenas para esse fim, não serão compartilhados com terceiros e posso pedir a exclusão a qualquer momento, conforme a LGPD (Lei 13.709/2018).</span></label>
 
+  <input type="hidden" name="subject" data-remove-prefix value="Nova avaliação AJ Performance">
   <button class="btn" type="submit">Quero minha avaliação gratuita ⚡</button>
 </form>
 </main>
