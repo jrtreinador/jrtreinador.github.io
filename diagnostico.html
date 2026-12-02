@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Diagnóstico grátis | JR Alta Performance</title>
-<meta name="description" content="Responda o diagnóstico gratuito e receba um retorno personalizado do André Junior pelo WhatsApp.">
+<title>Avaliação inicial gratuita | AJ Performance</title>
+<meta name="description" content="Descubra o que está impedindo você de alcançar seus resultados. Responda a avaliação inicial gratuita da AJ Performance.">
 <script>
   // O formulário só funciona no link da Netlify; quem abrir pelo GitHub é levado para lá.
   if (location.hostname.endsWith("github.io")) location.replace("https://jrtreinador.netlify.app/diagnostico");
@@ -23,25 +23,29 @@
   .foto{width:110px;height:110px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid var(--neon);box-shadow:var(--glow);margin:22px auto 14px;display:block}
   h1{font-family:"Bebas Neue";font-weight:400;font-size:46px;line-height:1;letter-spacing:.02em}
   h1 span{color:var(--neon);text-shadow:var(--glow)}
-  .sub{color:var(--muted);margin:10px auto 0;max-width:480px}
+  .headline{font-weight:700;font-size:18px;margin:12px auto 0;max-width:480px}
+  .sub{color:var(--muted);margin:8px auto 0;max-width:480px}
   .chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:16px 0 6px}
   .chips span{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--muted)}
   form{margin:22px 0 40px}
   fieldset{border:1px solid var(--line);background:var(--bg2);border-radius:18px;padding:20px 18px 6px;margin-bottom:16px}
+  fieldset.destaque{border-color:var(--neon);box-shadow:var(--glow)}
   legend{font-family:"Bebas Neue";font-size:24px;letter-spacing:.03em;padding:0 8px;color:var(--neon)}
   .q{margin-bottom:16px}
   .q>label,.q>.t{display:block;font-weight:600;font-size:15px;margin-bottom:7px}
   .q small{display:block;color:var(--muted);font-weight:400;font-size:13px;margin-top:-3px;margin-bottom:8px}
   input[type=text],input[type=email],input[type=tel],input[type=number],select,textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:13px 14px;color:var(--text);font:inherit;font-size:16px}
-  textarea{min-height:90px;resize:vertical}
   input:focus,select:focus,textarea:focus{outline:none;border-color:var(--neon);box-shadow:var(--glow)}
   .opts{display:grid;gap:8px}
   .opts label{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:15px;cursor:pointer}
   .opts input{accent-color:var(--blue);width:18px;height:18px;flex:none}
   .opts label:has(input:checked){border-color:var(--neon);box-shadow:var(--glow)}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .erro{display:none;color:#ff8a8a;font-size:13px;margin-top:6px}
+  .lgpd{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:13.5px;color:var(--muted);margin-bottom:16px;cursor:pointer}
+  .lgpd input{accent-color:var(--blue);width:18px;height:18px;flex:none;margin-top:2px}
+  .lgpd b{color:var(--text)}
   .btn{width:100%;background:var(--blue);color:#fff;border:0;border-radius:999px;padding:17px;font:inherit;font-weight:700;font-size:17px;cursor:pointer;box-shadow:0 0 0 1px var(--neon),var(--glow)}
-  .note{color:var(--muted);font-size:13px;text-align:center;margin-top:12px}
   .hp{position:absolute;left:-9999px}
   footer{color:var(--muted);font-size:13px;text-align:center;padding:0 0 30px}
   @media (max-width:520px){h1{font-size:40px}.two{grid-template-columns:1fr}}
@@ -49,82 +53,86 @@
 </head>
 <body>
 <header><div class="wrap">
-  <div class="logo">JR <b>⚡</b> ALTA PERFORMANCE</div>
+  <div class="logo">AJ <b>⚡</b> PERFORMANCE</div>
   <img class="foto" src="fotos/jr-kettlebell-hd.jpg" alt="André Junior">
-  <h1>Diagnóstico <span>grátis</span> 👇</h1>
-  <p class="sub">Responda em 3 minutos. Eu analiso pessoalmente as suas respostas e te chamo no WhatsApp com um retorno sobre o seu caso.</p>
-  <div class="chips"><span>⏱️ 3 minutos</span><span>🔒 Seus dados ficam só comigo</span><span>💬 Retorno no WhatsApp</span></div>
+  <h1>Avaliação inicial <span>gratuita</span></h1>
+  <p class="headline">Descubra o que está impedindo você de alcançar seus resultados!</p>
+  <p class="sub">Quero entender seu objetivo, sua rotina e suas principais dificuldades para identificar como posso ajudar você a evoluir através de um treinamento individualizado. Responda algumas perguntas e dê o primeiro passo para transformar seus resultados.</p>
+  <div class="chips"><span>⏱️ 3 minutos</span><span>🔒 Dados protegidos</span><span>💬 Retorno no WhatsApp</span></div>
 </div></header>
 
 <main class="wrap">
-<form name="diagnostico" method="POST" action="/obrigado" data-netlify="true" netlify-honeypot="campo-extra">
+<form name="diagnostico" method="POST" action="/obrigado" data-netlify="true" netlify-honeypot="campo-extra" id="form">
   <input type="hidden" name="form-name" value="diagnostico">
   <p class="hp"><label>Não preencha: <input name="campo-extra"></label></p>
 
-  <fieldset>
-    <legend>Sobre você</legend>
-    <div class="q"><label for="nome">Nome completo</label><input type="text" id="nome" name="nome" required autocomplete="name"></div>
-    <div class="two">
-      <div class="q"><label for="whatsapp">WhatsApp (com DDD)</label><input type="tel" id="whatsapp" name="whatsapp" required placeholder="(11) 99999-9999" autocomplete="tel"></div>
-      <div class="q"><label for="email">E-mail</label><input type="email" id="email" name="email" required autocomplete="email"></div>
+  <fieldset class="destaque">
+    <legend>Antes de começar</legend>
+    <div class="q"><span class="t">Você entende a diferença entre uma planilha pronta de treino e uma consultoria online individualizada?</span>
+      <div class="opts">
+        <label><input type="radio" name="sabe_diferenca" value="Sim" required>Sim</label>
+        <label><input type="radio" name="sabe_diferenca" value="Não">Não</label>
+      </div>
     </div>
-    <div class="two">
-      <div class="q"><label for="idade">Idade</label><input type="number" id="idade" name="idade" min="10" max="99" required></div>
-      <div class="q"><label for="cidade">Cidade / estado</label><input type="text" id="cidade" name="cidade" required placeholder="Ex.: São Paulo – SP"></div>
-    </div>
-    <div class="q"><label for="profissao">Profissão</label><input type="text" id="profissao" name="profissao" required></div>
   </fieldset>
 
   <fieldset>
-    <legend>Seu objetivo</legend>
-    <div class="q"><span class="t">Qual é o seu principal objetivo hoje?</span>
+    <legend>1 · Identificação</legend>
+    <div class="q"><label for="nome">Qual é o seu nome?</label><input type="text" id="nome" name="nome" required autocomplete="name"></div>
+    <div class="two">
+      <div class="q"><label for="whatsapp">Qual é o seu WhatsApp?</label><input type="tel" id="whatsapp" name="whatsapp" required placeholder="(11) 99999-9999" autocomplete="tel"></div>
+      <div class="q"><label for="idade">Qual é a sua idade?</label><input type="number" id="idade" name="idade" min="10" max="99" required></div>
+    </div>
+    <div class="two">
+      <div class="q"><label for="profissao">Qual a sua profissão?</label><input type="text" id="profissao" name="profissao" required></div>
+      <div class="q"><label for="instagram">Qual o seu Instagram?</label><input type="text" id="instagram" name="instagram" required placeholder="@seuperfil"></div>
+    </div>
+    <div class="two">
+      <div class="q"><label for="cidade">Cidade / estado</label><input type="text" id="cidade" name="cidade" required placeholder="Ex.: São Paulo – SP"></div>
+      <div class="q"><label for="email">E-mail <small style="display:inline;margin:0">(opcional)</small></label><input type="email" id="email" name="email" autocomplete="email"></div>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>2 · Objetivos</legend>
+    <div class="q"><span class="t">Qual é o seu principal objetivo atualmente?</span>
       <div class="opts">
-        <label><input type="radio" name="objetivo" value="Performance no esporte" required>Melhorar a performance no esporte</label>
-        <label><input type="radio" name="objetivo" value="Emagrecimento">Emagrecer</label>
-        <label><input type="radio" name="objetivo" value="Hipertrofia">Ganhar massa muscular</label>
+        <label><input type="radio" name="objetivo" value="Emagrecimento saudável" required>Emagrecimento saudável</label>
+        <label><input type="radio" name="objetivo" value="Hipertrofia e definição muscular">Hipertrofia e definição muscular</label>
+        <label><input type="radio" name="objetivo" value="Ganho de força e condicionamento">Ganho de força e condicionamento</label>
+        <label><input type="radio" name="objetivo" value="Alta performance esportiva">Alta performance esportiva</label>
         <label><input type="radio" name="objetivo" value="Saúde e qualidade de vida">Saúde e qualidade de vida</label>
-        <label><input type="radio" name="objetivo" value="Voltar de lesão / prevenir lesões">Voltar de uma lesão ou prevenir lesões</label>
+        <label><input type="radio" name="objetivo" value="Retorno aos exercícios após lesão">Retorno aos exercícios após lesão</label>
       </div>
+    </div>
+    <div class="q"><span class="t">O que mais dificulta você alcançar esse objetivo atualmente?</span><small>Pode marcar mais de uma opção.</small>
+      <div class="opts" id="dificuldades">
+        <label><input type="checkbox" name="dificuldades" value="Falta de orientação">Falta de orientação</label>
+        <label><input type="checkbox" name="dificuldades" value="Falta de constância">Falta de constância</label>
+        <label><input type="checkbox" name="dificuldades" value="Falta de resultados">Falta de resultados</label>
+        <label><input type="checkbox" name="dificuldades" value="Falta de tempo">Falta de tempo</label>
+        <label><input type="checkbox" name="dificuldades" value="Dores ou limitações físicas">Dores ou limitações físicas</label>
+        <label><input type="checkbox" name="dificuldades" value="Não sei como organizar meus treinos">Não sei como organizar meus treinos</label>
+      </div>
+      <p class="erro" id="erro-dif">Marque pelo menos uma opção.</p>
     </div>
     <div class="q"><label for="esporte">Pratica algum esporte? Qual?</label><small>Ex.: futebol, futsal, corrida, natação, ciclismo. Se não pratica, escreva "não".</small><input type="text" id="esporte" name="esporte" required></div>
-    <div class="q"><label for="porque">Por que esse objetivo é importante para você agora?</label><textarea id="porque" name="porque_agora" required></textarea></div>
-  </fieldset>
-
-  <fieldset>
-    <legend>Sua rotina</legend>
-    <div class="q"><span class="t">Hoje você treina quantas vezes por semana?</span>
-      <div class="opts">
-        <label><input type="radio" name="frequencia" value="Não treino" required>Não treino</label>
-        <label><input type="radio" name="frequencia" value="1 a 2 vezes">1 a 2 vezes</label>
-        <label><input type="radio" name="frequencia" value="3 a 4 vezes">3 a 4 vezes</label>
-        <label><input type="radio" name="frequencia" value="5 ou mais">5 ou mais</label>
-      </div>
-    </div>
-    <div class="q"><span class="t">Onde você treina ou pretende treinar?</span>
-      <div class="opts">
-        <label><input type="radio" name="local" value="Academia" required>Academia</label>
-        <label><input type="radio" name="local" value="Em casa">Em casa</label>
-        <label><input type="radio" name="local" value="Ao ar livre / campo / pista">Ao ar livre, campo ou pista</label>
-      </div>
-    </div>
     <div class="q"><label for="lesao">Tem alguma dor, lesão ou limitação?</label><small>Se não tiver, escreva "não".</small><input type="text" id="lesao" name="lesao" required></div>
   </fieldset>
 
   <fieldset>
-    <legend>Acompanhamento</legend>
-    <div class="q"><span class="t">Já treinou com personal ou consultoria antes?</span>
+    <legend>3 · Situação atual</legend>
+    <div class="q"><span class="t">Você pratica exercício físico atualmente?</span>
       <div class="opts">
-        <label><input type="radio" name="ja_treinou" value="Sim, personal presencial" required>Sim, com personal presencial</label>
-        <label><input type="radio" name="ja_treinou" value="Sim, consultoria online">Sim, com consultoria online</label>
-        <label><input type="radio" name="ja_treinou" value="Só com treino pronto / planilha">Só com treino pronto ou planilha</label>
-        <label><input type="radio" name="ja_treinou" value="Nunca">Nunca</label>
+        <label><input type="radio" name="pratica_exercicio" value="Sim, regularmente" required>Sim, regularmente</label>
+        <label><input type="radio" name="pratica_exercicio" value="Sim, mas sem frequência">Sim, mas sem frequência</label>
+        <label><input type="radio" name="pratica_exercicio" value="Não pratico atualmente">Não pratico atualmente</label>
       </div>
     </div>
-    <div class="q"><span class="t">Você sabe a diferença entre uma consultoria online e uma planilha de treino pronta?</span>
+    <div class="q"><span class="t">Você já teve acompanhamento de um personal ou consultoria online?</span>
       <div class="opts">
-        <label><input type="radio" name="sabe_diferenca" value="Sim" required>Sim</label>
-        <label><input type="radio" name="sabe_diferenca" value="Mais ou menos">Mais ou menos</label>
-        <label><input type="radio" name="sabe_diferenca" value="Não">Não</label>
+        <label><input type="radio" name="ja_teve_acompanhamento" value="Sim" required>Sim</label>
+        <label><input type="radio" name="ja_teve_acompanhamento" value="Não">Não</label>
       </div>
     </div>
     <div class="q"><span class="t">Qual formato te interessa mais?</span>
@@ -134,31 +142,52 @@
         <label><input type="radio" name="formato" value="Ainda não sei">Ainda não sei</label>
       </div>
     </div>
-    <div class="q"><span class="t">Quando você quer começar?</span>
+  </fieldset>
+
+  <fieldset>
+    <legend>4 · Próximo passo</legend>
+    <div class="q"><span class="t">Quando gostaria de começar?</span>
       <div class="opts">
-        <label><input type="radio" name="quando" value="Agora / esta semana" required>Agora, nesta semana</label>
-        <label><input type="radio" name="quando" value="Nos próximos 30 dias">Nos próximos 30 dias</label>
-        <label><input type="radio" name="quando" value="Só estou pesquisando">Só estou pesquisando</label>
+        <label><input type="radio" name="quando_comecar" value="Imediatamente" required>Imediatamente</label>
+        <label><input type="radio" name="quando_comecar" value="Nos próximos 7 dias">Nos próximos 7 dias</label>
+        <label><input type="radio" name="quando_comecar" value="Nos próximos 30 dias">Nos próximos 30 dias</label>
+        <label><input type="radio" name="quando_comecar" value="Estou apenas pesquisando">Estou apenas pesquisando</label>
       </div>
     </div>
-    <div class="q"><span class="t">Está disposto(a) a investir em um acompanhamento profissional para chegar no seu objetivo?</span>
+    <div class="q"><span class="t">Você estaria disposto(a) a investir em um acompanhamento individualizado para alcançar seus objetivos?</span>
       <div class="opts">
-        <label><input type="radio" name="investir" value="Sim" required>Sim</label>
-        <label><input type="radio" name="investir" value="Depende do valor">Depende do valor</label>
+        <label><input type="radio" name="investir" value="Sim, quero começar" required>Sim, quero começar</label>
+        <label><input type="radio" name="investir" value="Sim, gostaria de conhecer os planos">Sim, gostaria de conhecer os planos</label>
+        <label><input type="radio" name="investir" value="Depende do investimento e dos benefícios">Depende do investimento e dos benefícios</label>
         <label><input type="radio" name="investir" value="Não no momento">Não no momento</label>
       </div>
     </div>
-    <div class="q"><label for="horario">Melhor horário para eu te chamar</label>
+    <div class="q"><label for="horario">Melhor horário para eu te chamar no WhatsApp</label>
       <select id="horario" name="melhor_horario" required>
         <option value="">Escolha</option><option>Manhã</option><option>Tarde</option><option>Noite</option><option>Qualquer horário</option>
       </select>
     </div>
   </fieldset>
 
-  <button class="btn" type="submit">Quero meu diagnóstico ⚡</button>
-  <p class="note">Ao enviar, você autoriza o André Junior a entrar em contato pelo WhatsApp e e-mail informados.</p>
+  <label class="lgpd"><input type="checkbox" name="consentimento_lgpd" value="Autorizo" required><span><b>Autorizo a AJ Performance</b> a usar os dados informados neste formulário para entrar em contato comigo pelo WhatsApp e e-mail e apresentar seus serviços. Meus dados serão usados apenas para esse fim, não serão compartilhados com terceiros e posso pedir a exclusão a qualquer momento, conforme a LGPD (Lei 13.709/2018).</span></label>
+
+  <button class="btn" type="submit">Quero minha avaliação gratuita ⚡</button>
 </form>
 </main>
-<footer>© 2026 JR Alta Performance · André Junior · @jr.treinadorr</footer>
+<footer>© 2026 AJ Performance · André Junior · @jr.treinadorr</footer>
+<script>
+  // "O que mais dificulta" aceita várias respostas, mas pelo menos uma é obrigatória.
+  document.getElementById("form").addEventListener("submit", e => {
+    const marcadas = document.querySelectorAll('#dificuldades input:checked').length;
+    const erro = document.getElementById("erro-dif");
+    if (!marcadas) {
+      e.preventDefault();
+      erro.style.display = "block";
+      document.getElementById("dificuldades").scrollIntoView({behavior: "smooth", block: "center"});
+    } else {
+      erro.style.display = "none";
+    }
+  });
+</script>
 </body>
 </html>
